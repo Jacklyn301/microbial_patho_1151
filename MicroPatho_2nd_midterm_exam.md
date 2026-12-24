@@ -242,6 +242,10 @@ title: MicroPatho_2nd_midterm_exam
 
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/model_for_exporting_proteins_across_the_cell_membrane_in_bacteria_1126.png)
 
+3ZN8_Structural%20Basis%20of%20Signal%20Sequence%20Surveillance%20and%20Selection%20by%20the%20SRP-SR%20Complex.html
+
+<iframe src="https://Jacklyn301.github.io/2_molecular_model/3ZN8_Structural%20Basis%20of%20Signal%20Sequence%20Surveillance%20and%20Selection%20by%20the%20SRP-SR%20Complex.html" width="100%" height="600px"></iframe>
+
 - transmembrane protein 基本上會有好幾段的跨模螺旋，例如12個 (例如人類的GLUT1)
 
 <iframe src="https://Jacklyn301.github.io/molecular_model/4PYP_Crystal%20structure%20of%20the%20human%20glucose%20transporter%20GLUT1.html" width="100%" height="600px"></iframe>
@@ -264,6 +268,8 @@ title: MicroPatho_2nd_midterm_exam
 > - 此分泌動作需要ATP，由SecA 水解，**每水解一個ATP，大概可以推出 20 個胺基酸**
 
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/exporting_proteins_across_the_cell_membrane_and_the_function_of_SecB_1126.png)
+
+<iframe src="https://Jacklyn301.github.io/2_molecular_model/9SLC_Closed%20conformation%20dome%20complex%20including%20the%20Sec-translocon%20(SecYEG-SecA-SecDF)%20in%20untreated%20Mycoplasma%20pneumoniae%20cells.html" width="100%" height="600px"></iframe>
 
 #### 但故事還沒結束
 - 如果是gram (+)，有 Sec pathway 就結束了，但是gram (-) 還沒好
@@ -345,3 +351,343 @@ title: MicroPatho_2nd_midterm_exam
 |修復精確度	|可能產生indels，也就是插入or缺失|通常較精確|
 |主要活躍時期|全細胞週期|S/G2 phase|
 |主要限制|End compatibility|可用的同源模板|
+
+---
+
+## lecture 8
+### What are viruses
+- 他們就是是非常簡單的感染分子，遺傳物質加上蛋白質外殼
+- 他們確實有一些生命象徵，例如可以複製、突變等等，但是他們不是細胞
+- 它們通常是惰性的 (inert)，需要其他細胞來養活他們
+
+> [!Tip]
+> - 也就是說，自己一個人不可以複製，所以要用寄主細胞來複製
+
+- 他們會把自己的遺傳物質送到細胞裡面，並且要求細胞讓他們增殖
+- 這會造成細胞的代謝、基因活動、微環境的大改變
+
+#### 到底有多少病毒?
+- 在地球上約有 10 quintillion ( $10^{30}$ ) 個病毒，甚至比細菌還要多
+- 雖然細菌老是被當成疾病之王，但是病毒其實也不可小覷
+- 病毒不只影響人類健康免疫，也會影響微生物環境的平衡
+
+> [!Note]
+> - 所以不只要了解 virus，也要知道 virome ，也就是某個樣本、環境或宿主中所有病毒與其遺傳資訊的集合 🐱
+
+#### 怎麼分類病毒?
+- 其實病毒很難培養
+- 在分類上，病毒也沒有標準 (例如核糖體) 可以分
+- 因此，人類其實是以: 
+  - 寄主是誰
+  - 尺寸跟大小
+  - 核酸種類
+  - 是否有核膜
+
+#### 那它的感染範圍?
+- 額，我們認為所有生物都會被病毒感染
+- 這或許也難怪為什麼病毒會如此的複雜，形狀各異，型態不同，大小差別
+- 不過他們通常基本構造都有: 
+  - nucleic acid
+  - capsid
+  - 有些有envelope，例如流感病毒跟HIV
+
+> [!Tip]
+> - 病毒對60-80%的酒精非常敏感，尤其是有envelope的，因為**會破壞膜上的脂質 !!**
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/different_types_of_viruses_1217.png)
+
+#### structure: a closer look
+- nucleic acid 可以是DNA或是RNA
+- 單股或是雙股
+- 較少同時出現DNA + RNA
+- capsomer是形成capsid的單位，病毒形成的樣子通常有好幾種，例如: 
+  - cosahedron 二十面體
+  - helical filament 長螺旋絲
+- 至於envelope，記住，envelope上面，除了蛋白質是病毒的，其他的脂質或是醣類都是從宿主身上搶來的 😗
+- 通常是在出芽的時候，順便一起帶出來的
+
+#### 步驟
+- 感染前或感染早期宿主細胞... 
+  - 1\. 病毒編碼的 matrix protein 與質膜結合
+  - 2\. 病毒糖蛋白刺突融入細胞膜中。 
+  - 3\. 病毒 nucleocapsid (capsid + nuclear acid core)在膜附近組裝，然後開始出芽
+  - 4\. 隨著更多病毒刺突插入細胞膜，出芽過程繼續進行
+  - 5\. 出芽完成，成熟的病毒顆粒被釋放出來
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/the_host_cell_membrane_before_or_early_in_the_infection.png)
+
+### Influenza virus
+- 屬於核糖核蛋白複合體，含有: 
+  - NP: nucleoprotein: 結合在核酸上面
+  - RNA-dependent RNA polymerase (RdRp): 由 PB1, PB2, and PA 組成，形成另一股RNA
+
+<iframe src="https://Jacklyn301.github.io/2_molecular_model/9F2R_Influenza%20A-H17N10%20polymerase%20with%20bound%20promoter%20and%203'%20end%20of%20template%20in%20active%20site.html" width="100%" height="600px"></iframe>
+
+- envelope protein
+  - 凝血素: Haemagglutinin，binding to sialic acid，讓病毒進去
+  - 神經胺酸脢: 幫助 cleaving sialic acids，協助病毒出去
+
+<iframe src="https://Jacklyn301.github.io/2_molecular_model/3UBQ_Influenza%20hemagglutinin%20from%20the%202009%20pandemic%20in%20complex%20with%20ligand%203SLN.html" width="100%" height="600px"></iframe>
+
+
+- Matrix protein
+  - M1: scaffold，維持病毒結構，與NEP共同調控細胞內病毒RNA片段的運輸
+  - M2: ion channel，鑲嵌在病毒表面，幫助病毒內部的酸化，尤其是在病毒被吞噬體吃掉的時候
+  - 這個動作就會有機會釋放自己的 Ribonucleoprotein (RNP 核糖核蛋白複合體)
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/structure_of_influnza_virus_including_its_genome_1204.png)
+
+#### Antigenic Drift
+- 流感病毒基因的微小變化導致病毒表面蛋白 HA和 NA 的變化 
+- HA和NA表面可被宿主免疫系統識別，並能觸發抗體產生等免疫反應，且可在1-2週內清除。因此，這種感染僅呈流行性
+- Antigenic drift 通常會導致病毒之間產生密切的親緣關係
+- 針對一種流感病毒產生的抗體很可能會辨識並回應**抗原性相似的流感病毒**
+- 隨著時間的推移，HA 和 NA 的微小變化可能會累積，導致病毒的抗原性不同
+- 人體的抗體與病毒的結合方式不同，或者根本不結合，從而導致對特定流感病毒的保護作用喪失或降低
+
+> [!Tip]
+> - 然後你就要開始天天打了呵呵 🙂
+
+- 透過RNA重組進化出新的流感變種，可能導致嚴重的、廣泛的疾病大流行
+- 流感病毒發生突然的重大變化，導致流感病毒中出現新的 HA 或 NA 蛋白
+- 這些蛋白可能首次感染人類
+- 如果一種來自動物族群的流感病毒獲得了感染人類的能力（人畜共患），就可能發生轉變
+- 此類動物性病毒可能含有與人類病毒差異較大的 HA 或 HA/NA 組合，以至於大多數人對這種新病毒沒有免疫力
+- 流感病毒雖然一直在發生基因演化，並且經常發生抗原漂移，但抗原轉變並不常見。流感大流行也很少發生過
+
+> [!Note]
+> - 過去100年只發生過四次流感大流行 🐱
+
+### Viral entry
+- 病毒沒有自己的完整代謝系統，也沒有辦法像細菌一樣自己移動、主動尋找營養
+- 它必須先解決兩個問題
+  - 1\. **Attachment：** 我要怎麼找到正確的宿主細胞？
+  - 2\. **Penetration：** 我要怎麼把自己的 genome 或 capsid 送進細胞？
+- 而這兩個階段也決定了病毒的 **host range** 和 **tissue tropism**
+
+##### attachment
+- 病毒表面具有特定的 attachment proteins，可以與宿主細胞表面的 receptor 結合
+- 病毒可能會跟細胞撞擊上千次，才有辦法stick，這被稱為adsorbtion
+- 病毒用的蛋白包含: 
+  - SARS-CoV-2: **Spike (S) proteins**
+  - Influenza viruses: **Haemagglutinin (HA)**
+- 而人類當然也有自己的受體，例如: 
+  - SARS-CoV-2: 結合人類的 **angiotensin-converting enzyme 2 (ACE2)**
+  - Influenza viruses: 結合人類的 **sialic acid receptors**
+
+<iframe src="https://Jacklyn301.github.io/2_molecular_model/7A94_SARS-CoV-2%20Spike%20Glycoprotein%20with%201%20ACE2%20Bound.html" width="100%" height="600px"></iframe>
+
+- 然後進行胞吞作用
+
+> [!Important]
+> - **adsorbtion**: 病毒黏上去
+> - **absorbtion**: 病毒鑽進去
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/adsorbtion_versus_absorbtion_1223.png)
+
+#### SARS-CoV-2
+- 他的S1 protein結合在ACE2上面
+- 然後，S1 protein 會被宿主的蛋白酶降解，這導致了S2 protein的暴露
+- 接下來，宿主的 TMPRSS2 蛋白會進一步跟這個 S2 protein 結合，進行蛋白水解切割
+
+> [!Tip]
+> - 但是 ! **這一步就導致了 S2 構型發生變化，暴露了病毒的fusion peptide (FP)，病毒就這樣融進去了 !!**
+
+- 當病毒跟宿主融合後，病毒釋放自己的基因組
+
+> [!Important]
+> - 記得一定要看看[這個影片會考喔](https://www.youtube.com/watch?v=XlOi2hVGtg0)
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/Mechanisms_of_SARS-CoV-2_entry_into_cells_1223.png)
+
+
+#### Influenza viruses
+- Attachment: 病毒棘蛋白為hemagglutinin (HA)，結合人類的唾液酸 sialic acid
+- **Endosome acidification**: 當病毒被吞進去後，會跟溶體結合，pH值的下降 (M2 channel 不斷打入質子) 會導致HA產生構型變化
+- 這暴露了病毒的 fusion peptide (FP)，fusion peptide 跟溶體膜結合，matrix protein (M1) 跟 RNP 間的作用力降低
+- 最後使得RNP被釋放出來 !!
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/Influenza%20viruses%20enter%20host%20cells%20through%20endosomal%20entry.png)
+
+> [!Tip]
+> - 更多詳細內容可以[看這裡](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2018.01581/full)
+
+#### 小比較 🐱
+
+|feature|流感病毒|COVID|
+|---|---|---|
+|宿主受體|唾液酸|ACE2|
+|主要進入途徑|被吞噬後再釋放|• 直接從細胞膜釋放 (if TMPRSS2+, fused with cell membrane)<br>• 被吞噬後再釋放|
+|融合trigger條件|pH低|TMPRSS2嘗試裂解S2|
+
+> [!Important]
+> - 記得一定要看看[這個影片會考喔](https://www.youtube.com/watch?v=tB5FQZi4HKY&t=118s)
+
+### AIDS
+- 第一個案例發生在1980
+- 美國 CDC 發表了一份報告。洛杉磯有五名原本健康的年輕男性，突然罹患一種罕見的肺炎：**Pneumocystis pneumonia**，這種疾病通常與免疫功能低下有關。
+- 醫師開始懷疑：這些人的免疫系統是不是出了什麼嚴重問題？
+- 後來又陸續出現其他病例，包括罕見的 Kaposi's sarcoma（卡波西氏肉瘤）
+- 1982 年，這種疾病正式被稱為 **AIDS（Acquired Immunodeficiency Syndrome）**，並且在1983年被成功分離出來
+
+> [!Tip]
+> - CD4 T cells: 我死光光了 🙂💀💀
+
+#### 不同譜系
+- **HIV-1 和 HIV-2 不只是同一種病毒的兩個亞型，而是兩種不同的病毒！**
+- 更有趣的是，它們甚至有**不同的演化起源**！
+  - **HIV-1**：主要源自黑猩猩的 SIV（Simian Immunodeficiency Virus），部分譜系與大猩猩有關。
+  - **HIV-2**：源自西非的白頂白眉猴（sooty mangabey）所攜帶的 SIV
+
+#### 簡介: 
+- 反轉錄病毒 (retrovirus)、慢病毒 (lentivirus)、帶膜的病毒 (enveloped virus)
+- 基因組為兩條ssRNA，共九個病毒基因，25種棘蛋白，45種膜蛋白，在RNA基因組末端還有很長的一段序列
+- 病毒結合宿主的蛋白是一種heterodimers，為 **gp120:gp41**
+
+<iframe src="https://Jacklyn301.github.io/2_molecular_model/8VH3_CH505.M5.G458Y%20CE2%20Design%20SOSIP.html" width="100%" height="600px"></iframe>
+
+- 還有幾種重要的酵素，包含: 
+  - (1) reverse transcriptase
+  - (2) integrase
+  - (3) protease
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/virion_structure_of_HIV_1223.png)
+
+- gp120跟CD4受體結合，這種結合會釋放 gp41，導致膜的融合，釋放基因組
+- 然後，兩段RNA都會進行反轉錄，形成cDNA，遷入宿主基因組，形成 provirus
+
+#### 潛伏時間
+- 受到感染的T細胞會被利用NF- $\kappa$ B 來誘導HIV genome的慢慢複製
+- 這些複製出來的genome組裝出來的蛋白，包含 Tat 跟 Rev
+  - Tat 增加轉錄能力，並且穩定自己的genome (自動化機器人)
+  - Rev 會把其他的 genome帶到適合的細胞質中，以進行 late viral proteins (如gp160, Pol, and Gag) 的複製 (卡車司機)
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/The_life_cycle_of_HIV_1223.png)
+
+---
+
+
+## lecture 9
+### Viral Nucleic Acid
+- 無論病毒carry怎樣的核酸，它們都需要找出合成mRNA的方法，讓核糖體做出來蛋白質
+- 也由於他們都長得不一樣，所以它們做出transcript的方式都不一樣
+
+#### dsDNA
+- 只要有本事把核酸放進去就可以了 XD
+- 寄主會直接辨識，並且生成蛋白質
+- 例如泡疹病毒
+
+#### ssDNA
+- 要先用宿主的DNA polymerase，來辨認他，改成形成雙股
+- 至於它們要怎麼把dsDNA再包裝時變成ssDNA，還是需要想辦法]
+- 以 Parvovirus（細小病毒）為例：
+- Parvovirus 採用一種稱為 **rolling-hairpin replication（滾動髮夾複製）** 的機制
+  - 病毒 DNA 末端具有 hairpin（髮夾）結構。
+  - 病毒的 NS1／Rep 蛋白在特定位置切開 DNA，產生可供延伸的 3′-OH。
+  - DNA polymerase 從這個位置延伸新的 DNA。
+  - 延伸過程中發生 **strand displacement**，將原本配對的 DNA 股推開。
+  - 經過後續的複製與切割處理，產生可供包裝的 ssDNA 基因組
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/Rolling-hairpin-replicating-genomes_of_parvovirus_1224.png)
+
+> [!Tip]
+> - 祖先長怎樣，後代就要長怎樣
+> - ssDNA  → dsDNA  → ssDNA
+
+#### +ssRNA
+- 由於他直接就是模板股，因此這整個看起來就是直接可以translate蛋白質
+- 他是自己的genome，也是viral mRNA
+- 他的genome做法，用的就是**RNA replicase** (RdRp)，這來自於第一次注射的 +ssRNA，轉錄之後形成的
+- 利用RNA做出RNA，這時做出來的，是負股的RNA (不是正股喔)
+- 這種負股RNA是當作 "模板"，不適合型成genome，也不能成為viral mRNA
+
+> [!Tip]
+> - (+) ssRMA → (-)ssRNA  → (+)ssRNA
+
+#### -ssRNA
+- 例如流感、Ebola
+- 他們的genome是負股，無法馬上合成蛋白質，但是可以做為模板，利用自己的 RNA replicase (已經本來就做好 !!)，形成+ssRNA
+- +ssRNA也可以當作模板，形成病毒的genome (-ssRNA)
+
+> [!Tip]
+> - (-)ssRNA  → (+)ssRNA  → (-)ssRNA
+
+#### retrovirus
+- 例如HIV
+- genome是 **+ssRNA**，但是他會做成逆轉錄成 -ssDNA (逆轉錄酶)
+- 然後再用宿主的DNA polymerase，形成雙股，並且 integrate 這個 dsDNA
+
+> [!Tip]
+> - (+)ssRNA  → (-)ssDNA  → dsDNA  → (+)ssRNA
+> - 該病毒最重要的兩個酵素: **integrase、reverse transcriptase (RT)**
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/viral_strategy_to_replicate_transcribe_and_translate_-1204.png)
+
+> 更多內容請[看這個影片](https://www.youtube.com/watch?v=ZExQ3ifQahw) 😏
+
+#### 細節在這
+- 這種能夠有RT的病毒，非常重要，畢竟，只有你有RT嘛，那我為什麼不target你來做預防呢
+- 當然，事情沒有那麼容易啦
+- 病毒這樣做，是為了免於寄主的攻擊，最危險的地方 (細胞) 就是最安全的地方
+- 除了retrovirus，大部分的病毒都遵守central dogma
+- 當然我們也不知道為什麼要用這麼多奇怪的方式來形成病毒蛋白 🙂🙂
+
+### make viral protein
+- 第一步就是最重要的，就是mRNA
+- 然後再透過寄主的合成幫忙
+
+#### 八段 -ssRNA
+- influenza的基因組一共有八段
+- 透過 **hemogglutinin (凝血素，HA)** 進入宿主 (結合**sialic acid receptor**)
+- 當遇上酸性環境，兩膜融合，就會釋放genome、RdRp、NP2等等 (這一堆被稱為 ribonucleorotein complexes，RNPs) 
+- RdRp蛋白包含 PA、PB1、PB2 三種蛋白 (上次說過了)
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/structure_of_influnza_virus_including_its_genome_1204.png)
+
+> [!Important]
+> ##### cap snatching
+> - RdRp 可以去**搶宿主的 5'cap**，幫助自己的mRNA合成蛋白質、並且保護不被降解
+
+- 流感病毒會把自己的HA、NA 插在宿主細胞膜上面，這些受體在遇到病毒的細胞後，會促進budding
+- NA: 會**促進病毒離開宿主，去分解sialic acid residue**
+- 在進入時透過NA 把病毒拉更近，出去時就要斷捨離 🙂
+
+### latency
+- 也就是潛伏期
+- 最有名的例子，就是皰疹病毒，以及HIV
+- 帶狀泡疹 (shingles) 也被稱為皮蛇
+- 如果你是 case，可能在老後，發現自己腹部左側發現一堆水泡，而且痛得要死
+- 這種shingles 通常會出現在以前長過水痘 chickenpox 的患者
+- 治療皮蛇方式，就是利用抗病毒藥物
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/image_of_Shingles_rash.jpg)
+
+#### viral latency 到底是甚麼
+- 聰明 (+) 的病毒，不會讓宿主太快死掉，因為他們需要寄主的酵素去複製
+- 這些傢伙就會藏在細胞中，不複製，也幾乎不發病
+- 這就是潛伏期
+- 水痘就是其中一個，同時， $\lambda$ phage 也是可以潛伏的病毒
+- 這些病毒要產生症狀，可能需要很久很久很久....
+- 剛開始會有急性感染，然後之後就 "好像消失" 了
+- 這些病毒形成 provirus 的情況，鑲嵌在宿主的基因組內
+  - 例如 HIV
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/image_bank/main/concentration_of_CD4_cell_and_HIV_RNA_in_human_body_0615.png)
+
+- 如果並未嵌入，而是形成環狀DNA，那就是 episome
+  - 例如herpesvirus
+
+#### 舉例 KSHV
+- 卡波西肉瘤也是有關於泡疹病毒的一種
+- LANA 是一種核抗原，把 episome 牢牢抓在染色體上面
+- 當染色體複製時，provirus也複製一次，形成兩個episome
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/replication_and_segregation_of_Kaposi%E2%80%99s_sarcoma-associated_herpesvirus_1204.png)
+
+<iframe src="https://Jacklyn301.github.io/2_molecular_model/4K2J_Decameric%20ring%20structure%20of%20KSHV%20(HHV-8)%20latency-associated%20nuclear%20antigen%20(LANA)%20DNA%20binding%20domain.html" width="100%" height="600px"></iframe>
+
+- 相反，provirus (or prophage) 的話，只有在即將要複製、感染時，才會從宿主基因組脫離
+- 整個病毒在休眠的宿主，我們稱為lysogen (zzzz)
+
+> [!Tip]
+> - lysogenic conversion，就是宿主被感染後，毒性大增，或是完全變了一個細菌的狀態 (我變異了哈哈哈 🙂)
